@@ -64,7 +64,7 @@ class Settings(BaseSettings):
 
     max_tool_iterations: int = 8
     max_context_tokens: int = 32000
-    max_output_tokens: int = 4096
+    max_output_tokens: int = 16384
     request_timeout_seconds: float = 60.0
     sse_heartbeat_seconds: int = 15
 

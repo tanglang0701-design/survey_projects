@@ -30,7 +30,8 @@ services:
 
   web:
     build:
-      context: ./frontend
+      context: .
+      dockerfile: frontend/Dockerfile
       args:
         VITE_AGENT_URL: ${PUBLIC_AGENT_URL}
     container_name: survey-web

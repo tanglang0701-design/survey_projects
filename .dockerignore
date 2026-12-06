@@ -13,4 +13,3 @@ logs
 agent-backend/data
 backend/tests
 agent-backend/tests
-frontend/public/help/images
