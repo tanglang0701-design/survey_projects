@@ -1,0 +1,21 @@
+<script setup lang="ts">
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
+</script>
+
+<template>
+  <div class="center-page">
+    <el-result
+      icon="warning"
+      title="页面不存在"
+      sub-title="链接可能有误，或者内容已经被删除"
+    >
+      <template #extra>
+        <el-button type="primary" @click="router.push('/surveys')">
+          返回首页
+        </el-button>
+      </template>
+    </el-result>
+  </div>
+</template>

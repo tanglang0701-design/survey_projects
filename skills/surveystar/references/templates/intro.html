@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产品介绍</title>
+  <style>
+    :root { --brand: #1677ff; --text: #1f2329; --muted: #646a73; --line: #eef0f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: #fff; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 700; color: var(--brand); }
+    .hero { padding: 72px 0 48px; }
+    .hero h1 { margin: 0 0 16px; font-size: clamp(30px, 5vw, 46px); line-height: 1.18; }
+    .hero p { max-width: 640px; margin: 0; color: var(--muted); font-size: 18px; line-height: 1.7; }
+    .stats { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); padding: 24px 0 56px; }
+    .stat { padding: 24px; border: 1px solid var(--line); border-radius: 14px; }
+    .stat strong { display: block; font-size: 30px; color: var(--brand); }
+    .stat span { color: var(--muted); font-size: 14px; }
+    section.feature { padding: 48px 0; border-top: 1px solid var(--line); }
+    .feature h2 { margin: 0 0 12px; font-size: 24px; }
+    .feature p { margin: 0; color: var(--muted); line-height: 1.8; }
+    footer { padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><span class="brand">品牌名称</span></div></header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>产品名称与一句话定位</h1>
+      <p>说明产品面向谁、解决什么问题、与替代方案相比有什么不同。</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><strong>10k+</strong><span>服务用户</span></div>
+      <div class="stat"><strong>99.9%</strong><span>可用性</span></div>
+      <div class="stat"><strong>3 分钟</strong><span>快速上手</span></div>
+    </section>
+
+    <section class="feature">
+      <h2>能力一</h2>
+      <p>说明这项能力的具体价值和适用场景。</p>
+    </section>
+
+    <section class="feature">
+      <h2>能力二</h2>
+      <p>说明这项能力的具体价值和适用场景。</p>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 品牌名称</div></footer>
+</body>
+</html>

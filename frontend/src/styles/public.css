@@ -1,0 +1,130 @@
+.center-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.webpage-shell {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+}
+
+.webpage-shell iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.public-page {
+  max-width: 680px;
+  margin: 24px auto 48px;
+  padding: 28px 24px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.06);
+}
+
+.public-title {
+  margin: 0 0 8px;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.public-description {
+  margin: 0 0 22px;
+  color: var(--muted);
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.question-block {
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+
+.question-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+.required-mark {
+  color: var(--danger);
+  margin-left: 4px;
+}
+
+.question-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.choice-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.choice-list .el-radio,
+.choice-list .el-checkbox {
+  margin-right: 0;
+  height: auto;
+  white-space: normal;
+}
+
+.question-error {
+  color: var(--danger);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rating-labels {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.public-submit {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.public-footer {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .public-page {
+    margin: 0;
+    min-height: 100vh;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 22px 18px 40px;
+  }
+
+  .public-title {
+    font-size: 22px;
+  }
+
+  .question-title {
+    font-size: 16px;
+  }
+}

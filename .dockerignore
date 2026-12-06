@@ -1,0 +1,16 @@
+.git
+.run
+logs
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/dist
+**/.env
+**/.env.*
+!**/.env.example
+agent-backend/data
+backend/tests
+agent-backend/tests
+frontend/public/help/images

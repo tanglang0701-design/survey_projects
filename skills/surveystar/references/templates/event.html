@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>活动页</title>
+  <style>
+    :root { --brand: #1677ff; --text: #1f2329; --muted: #646a73; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: #0f172a; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    .hero { padding: 88px 0 64px; color: #fff; }
+    .tag { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.14); font-size: 13px; }
+    h1 { margin: 20px 0 16px; font-size: clamp(30px, 6vw, 50px); line-height: 1.15; }
+    .lead { max-width: 620px; color: rgba(255,255,255,.76); font-size: 17px; line-height: 1.7; }
+    .meta { display: flex; flex-wrap: wrap; gap: 24px; margin: 32px 0; color: rgba(255,255,255,.86); }
+    .meta strong { display: block; font-size: 13px; color: rgba(255,255,255,.55); margin-bottom: 4px; }
+    .cta { display: inline-block; padding: 14px 30px; border-radius: 10px; background: #fff; color: #0f172a; text-decoration: none; font-weight: 600; }
+    .agenda { background: #fff; border-radius: 18px 18px 0 0; padding: 40px 0 56px; margin-top: 40px; }
+    .agenda h2 { margin: 0 0 20px; font-size: 22px; }
+    .item { display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid #eef0f3; }
+    .time { width: 84px; flex: 0 0 84px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .item p { margin: 0; line-height: 1.6; }
+    footer { padding: 20px 0; color: var(--muted); font-size: 13px; text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="hero wrap">
+    <span class="tag">活动类型</span>
+    <h1>活动标题</h1>
+    <p class="lead">用一段话说明活动主题、适合人群和能获得什么。</p>
+
+    <div class="meta">
+      <div><strong>时间</strong>2026-12-20 14:00</div>
+      <div><strong>地点</strong>城市 · 场地名称</div>
+      <div><strong>主办方</strong>组织名称</div>
+    </div>
+
+    <a class="cta" href="#" target="_blank" rel="noopener">立即报名</a>
+  </main>
+
+  <section class="agenda">
+    <div class="wrap">
+      <h2>活动议程</h2>
+      <div class="item"><div class="time">14:00</div><p>签到与开场</p></div>
+      <div class="item"><div class="time">14:30</div><p>主题分享</p></div>
+      <div class="item"><div class="time">15:30</div><p>圆桌讨论</p></div>
+      <div class="item"><div class="time">16:30</div><p>自由交流</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 主办方</footer>
+</body>
+</html>

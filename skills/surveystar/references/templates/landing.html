@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产品落地页</title>
+  <style>
+    :root { --brand: #1677ff; --text: #1f2329; --muted: #646a73; --bg: #f7f8fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: var(--bg); }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 20px 0; }
+    .brand { font-weight: 700; font-size: 18px; color: var(--brand); }
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .hero h1 { margin: 0 0 16px; font-size: clamp(32px, 6vw, 52px); line-height: 1.15; }
+    .hero p { margin: 0 auto 28px; max-width: 640px; color: var(--muted); font-size: 18px; line-height: 1.7; }
+    .cta { display: inline-block; padding: 14px 32px; border-radius: 10px; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; }
+    .features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); padding-bottom: 72px; }
+    .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 6px 24px rgba(31, 35, 41, .06); }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.7; }
+    footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><span class="brand">品牌名称</span></div></header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>一句话说明产品价值</h1>
+      <p>用两三句话解释产品解决什么问题、适合谁使用。</p>
+      <a class="cta" href="#" target="_blank" rel="noopener">立即了解</a>
+    </section>
+
+    <section class="features">
+      <article class="card">
+        <h3>核心能力一</h3>
+        <p>说明这项能力带来的具体收益。</p>
+      </article>
+      <article class="card">
+        <h3>核心能力二</h3>
+        <p>说明这项能力带来的具体收益。</p>
+      </article>
+      <article class="card">
+        <h3>核心能力三</h3>
+        <p>说明这项能力带来的具体收益。</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>© 2026 品牌名称</footer>
+</body>
+</html>

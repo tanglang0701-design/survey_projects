@@ -1,0 +1,38 @@
+# secrets / local environment
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+!deploy/env.example
+*.pem
+*.key
+*.p12
+服务器环境/nginx 和 mysql.txt
+服务器环境/*.local.*
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# local
+*.log
+.DS_Store
+browser-check-*.png
+.claude/settings.local.json
+
+# agent runtime
+agent-backend/data/
+
+# local dev run
+logs/
+.run/

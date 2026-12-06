@@ -1,0 +1,26 @@
+services:
+  mcp:
+    build: .
+    restart: unless-stopped
+    environment:
+      SURVEY_API_BASE: http://backend:8100
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: 8200
+      MCP_PATH: /mcp
+      MCP_PUBLIC_URL: https://<域名>
+      MCP_ALLOWED_HOSTS: "<域名>,<域名>:*"
+      LOG_LEVEL: info
+    expose:
+      - "8200"
+    depends_on:
+      - backend
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8200/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+# 说明：
+# - 不映射 8200 到宿主机，由 nginx 通过容器网络或 127.0.0.1 反代。
+# - 如果 backend 服务名不同，请修改 SURVEY_API_BASE。
+# - 不配置数据库地址和密码。
