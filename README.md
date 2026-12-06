@@ -6,7 +6,7 @@
 
 ---
 
-## 示例地址：`http://<ECS_IP>/`
+## 示例地址：http://8.166.135.135/
 
 ## 目录
 
@@ -57,10 +57,10 @@
 
 | 入口 | 地址 |
 |---|---|
-| 主站 | `http://<ECS_IP>/` |
-| AI 助手 | `http://<ECS_IP>/agent/` |
-| MCP | `http://<ECS_IP>/mcp` |
-| MCP 健康检查 | `http://<ECS_IP>/mcp/health` |
+| 主站 | `http://8.166.135.135/` |
+| AI 助手 | `http://8.166.135.135/agent/` |
+| MCP | `http://8.166.135.135/mcp` |
+| MCP 健康检查 | `http://8.166.135.135/mcp/health` |
 
 - 部署过程：[服务器环境/生产部署过程.md](服务器环境/生产部署过程.md)
 - 服务器运维：登录服务器后在 `/opt/survey` 执行 `./start.sh`、`./stop.sh`、`./restart.sh`、`./status.sh`
